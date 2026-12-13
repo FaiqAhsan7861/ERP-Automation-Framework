@@ -1,0 +1,20 @@
+Customer Number Found in Table: Customer-00000002325
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002325
+	
+TcsSystem
+	
+Tech
+	
+787566556
+	
+889767654
+	
+Rp 0.00
+Complete Customer Row:

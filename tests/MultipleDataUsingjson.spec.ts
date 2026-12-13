@@ -4,7 +4,7 @@ import testData from '../TestData/ErpData.json'
 //console.log(testData.Customers)
 test.describe('using json file data',()=>{
     for (const sup of testData.Suppliers) {
-    test(`Validate Supplier ${sup.SupplierName}`,async({supplierpage})=>{
+    test(`Validate Supplier ${sup.Address}`,async({supplierpage})=>{
         await supplierpage.addSupplier(
             sup.SupplierName,
             sup.Address,
