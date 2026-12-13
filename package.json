@@ -1,0 +1,24 @@
+{
+  "name": "erp_framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "Single-Data":"npx playwright test tests/SingleData.spec.ts",
+    "test:allure":"npx allure generate allure-results --clean -o allure-report && npx allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,24 @@
+Supplier Number Found in Table: Supplier-00000002915
+Complete Supplier Row:
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000002915
+	
+FaiqAhsan
+	
+2333333333334
+	
+3234324344
+	
+323332
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:

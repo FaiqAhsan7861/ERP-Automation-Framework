@@ -1,0 +1,20 @@
+Customer Number Found in Table: Customer-00000002317
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002317
+	
+Tech4
+	
+frek
+	
+874875478
+	
+745765759
+	
+Rp 0.00
+Complete Customer Row:

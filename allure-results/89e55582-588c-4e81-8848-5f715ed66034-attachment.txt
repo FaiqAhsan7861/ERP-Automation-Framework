@@ -1,0 +1,24 @@
+Supplier Number Found in Table: Supplier-00000002962
+Complete Supplier Row:
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000002962
+	
+Wipro3
+	
+Faiq
+	
+23434346
+	
+45454547
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:
