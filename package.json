@@ -5,7 +5,10 @@
   "main": "index.js",
   "scripts": {
     "Single-Data":"npx playwright test tests/SingleData.spec.ts",
-    "test:allure":"npx allure generate allure-results --clean -o allure-report && npx allure open allure-report"
+     "Using-Jsonfile": "npx playwright test tests/MultipleDataUsingjson.spec.ts",
+    "test:allure":"npx allure generate allure-results --clean -o allure-report && npx allure open allure-report",
+     "Using-Excelfile": "npx playwright test tests/MultipleDataUsingExcel.spec.ts",
+    "All-Tests":"npx playwright test"
   },
   "keywords": [],
   "author": "",
